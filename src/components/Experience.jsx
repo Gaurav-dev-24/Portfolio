@@ -14,39 +14,46 @@ const EXPERIENCES = [
   {
     id: '01',
     year: '2026',
-    org: 'IEEE Silver Oak University Student Branch',
-    icon: iconIEEE,
+    org: 'AWS Student Builder Group at Silver Oak University',
+    icon: iconAWS,
     roles: [
       {
-        title: 'IEEE SOU SB Webmaster',
-        period: 'Apr 2026 — Present',
-        description: 'Leading and managing the technical and web-related operations of the IEEE SOU Student Branch, including platform maintenance, digital systems, and technical execution for organisational activities.',
+        title: 'Group Leader',
+        period: 'May 2026 — May 2027',
+        description: "Leading the university's AWS student community and organizing technical events with industry and community speakers.",
         type: 'current',
-      },
-      {
-        title: 'IEEE SOU SB Member',
-        period: 'Feb 2026 — Mar 2026',
-        description: 'Actively contributed to technical initiatives, community activities, and collaborative engineering-focused events within the IEEE student branch.',
-        type: 'past',
       },
     ],
   },
   {
     id: '02',
     year: '2026',
-    org: 'AWS Student Builder Group at Silver Oak University',
-    icon: iconAWS,
+    org: 'Axisray Pvt. Limited',
     roles: [
       {
-        title: 'Member',
-        period: 'Feb 2026 — Present',
-        description: 'Participating in cloud-focused learning initiatives, technical collaboration, and hands-on exploration of AWS technologies and modern cloud workflows.',
-        type: 'current',
+        title: 'Deep Learning & MLOps Intern',
+        period: 'May 2026 — Jun 2026, Nov 2025 — Dec 2025',
+        description: 'Built a serverless AWS app that extracts and stores invoice data with S3, SQS, Lambda, Textract and DynamoDB, with a FastAPI backend and a GitHub Actions pipeline that deploys through AWS SAM.',
+        type: 'industry',
       },
     ],
   },
   {
     id: '03',
+    year: '2026',
+    org: 'IEEE Silver Oak University Student Branch',
+    icon: iconIEEE,
+    roles: [
+      {
+        title: 'IEEE SOU SB Webmaster',
+        period: 'Jan 2026 — Dec 2026',
+        description: 'Maintaining the branch website and working on the branch portal with React, FastAPI, MySQL and Docker.',
+        type: 'current',
+      },
+    ],
+  },
+  {
+    id: '04',
     year: '2026',
     org: 'Google Developers Group — Silver Oak University',
     icon: iconGoogle,
@@ -60,16 +67,29 @@ const EXPERIENCES = [
     ],
   },
   {
-    id: '04',
+    id: '05',
     year: '2025',
-    org: 'Micro Service Technologies',
+    org: 'SoftVan Ltd',
+    roles: [
+      {
+        title: 'Computer Vision & Deep Learning Intern',
+        period: 'Jun 2025 — Jul 2025',
+        description: 'Developed a yoga pose classification model on 5,994 images with TensorFlow, Keras and MobileNetV2, and worked on traffic surveillance and hand-gesture drawing projects.',
+        type: 'industry',
+      },
+    ],
+  },
+  {
+    id: '06',
+    year: '2025',
+    org: 'Micro Information Technology Services',
     icon: iconMicro,
     certificate: microCert,
     roles: [
       {
-        title: 'AI Intern',
-        period: 'Jun 2025 — Jul 2025',
-        description: 'Worked on AI-focused development tasks involving backend workflows, intelligent system implementation, and practical exposure to real-world software development environments.',
+        title: 'AI/ML Intern',
+        period: 'Jun 2025',
+        description: 'Completed a one-month program on AI-focused development tasks and backend workflows.',
         type: 'industry',
       },
     ],
@@ -196,7 +216,7 @@ const ExperienceCard = ({ exp, isLeft }) => {
               {exp.icon ? (
                 <img src={exp.icon} alt={`${exp.org} logo`} className="w-full h-full object-contain p-1 bg-white/5" />
               ) : (
-                <span className="text-[10px] text-white/30 font-mono tracking-wider">LOGO</span>
+                <span className="text-lg text-white/60 font-bold">{exp.org.charAt(0)}</span>
               )}
             </div>
             <h3 className="text-xl md:text-2xl font-bold text-white tracking-tight drop-shadow-md">

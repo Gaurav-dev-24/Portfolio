@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import gsap from 'gsap';
-import resumePDF from '../assets/resume/Gaurav Jangid Resume-1.pdf';
+import resumePDF from '../assets/resume/Gaurav_Jangid_Resume.pdf';
 import Magnetic from './Magnetic';
 
 const NAV_LINKS = [

@@ -24,7 +24,7 @@ const PROJECTS = [
   {
     id: '02',
     name: 'VisionFlow Traffic System',
-    description: 'A computer vision–based traffic monitoring system built using OpenCV for real-time vehicle detection, traffic analysis, and intelligent monitoring workflows.',
+    description: 'Detects, tracks and counts vehicles by type and direction with YOLOv8 and ByteTrack. Processed 1,900 frames from 4 test videos at about 12–14 FPS on a CPU.',
     tech: ['Python', 'OpenCV', 'YOLO', 'Computer Vision'],
     image: imgVisionFlow,
     video: '/videos/1.mp4',
