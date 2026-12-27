@@ -21,7 +21,7 @@ const EDUCATION = [
   {
     id: '01',
     institution: 'Silver Oak University',
-    degree: "Bachelor's Degree in Computer Engineering",
+    degree: "B.Tech. in Computer Science – AI & ML",
     period: '2023 — 2027',
     description: 'Focused on software engineering, full-stack development, cloud technologies, AI systems, and scalable application development through academic and practical projects.',
     status: 'Ongoing',

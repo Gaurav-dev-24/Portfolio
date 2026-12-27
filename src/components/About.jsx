@@ -99,13 +99,13 @@ export default function About() {
 
           <div className="overflow-hidden">
             <p className="stagger-reveal text-lg md:text-xl text-gray-400 font-light leading-relaxed max-w-xl">
-              I am a Full-Stack & AI Developer currently pursuing my Computer Engineering degree at Silver Oak University. I specialize in building highly scalable web applications and intelligent systems, blending robust backend architectures with intuitive frontend experiences.
+              I am a Full-Stack & AI Developer currently pursuing a B.Tech. in Computer Science – AI & ML at Silver Oak University. I specialize in building highly scalable web applications and intelligent systems, blending robust backend architectures with intuitive frontend experiences.
             </p>
           </div>
 
           <div className="overflow-hidden">
             <p className="stagger-reveal text-base text-gray-500 font-light leading-relaxed max-w-xl">
-              My core stack includes React.js, Node.js, Python, and cloud infrastructure like AWS. From developing Text-to-SQL platforms like QueryMind AI to computer vision traffic systems, I thrive on turning complex logic into efficient, production-ready solutions. I am also an active Webmaster at the IEEE SOU Student Branch and an AWS Student Builder.
+              My core stack includes React.js, Node.js, Python, and cloud infrastructure like AWS. From developing Text-to-SQL platforms like QueryMind AI to computer vision traffic systems, I thrive on turning complex logic into efficient, production-ready solutions. I am also an active Webmaster at the IEEE SOU Student Branch and lead the AWS Student Builder Group.
             </p>
           </div>
 
