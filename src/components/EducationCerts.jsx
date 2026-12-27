@@ -11,6 +11,7 @@ import ideaToAppCert from '../assets/certificates/From_Idea_to_App.pdf';
 import mlHackathonCert from '../assets/certificates/ML_Hacakthon.pdf';
 import tataCert from '../assets/certificates/TATA CERTIFICATE.pdf';
 
+import awsLogo from '../assets/experience/aws.jpg';
 import certLogo1 from '../assets/certificates/image.png';
 import certLogo2 from '../assets/certificates/image copy.png';
 import certLogo3 from '../assets/certificates/image copy 2.png';
@@ -37,6 +38,29 @@ const EDUCATION = [
     status: 'Completed',
     type: 'school',
     logo: kvLogo,
+  },
+];
+
+const AWARDS = [
+  {
+    id: 'a01',
+    issuer: 'AWS Builder Center',
+    title: 'Always-On Agent Weekend Challenge',
+    description: 'Won an AWS Builder Jacket as one of the first 100 qualifying entries, with AI Job Search Coach: an agent that gathers new job listings each morning and emails an AI report.',
+    category: 'Winner',
+    file: 'https://github.com/Gaurav-dev-24/AWS-Agent',
+    linkText: 'View Project',
+    logo: awsLogo,
+  },
+  {
+    id: 'a02',
+    issuer: 'AWS Builder Center',
+    title: 'Turn One Annoying Task Into an App Challenge',
+    description: 'Won a second AWS Builder Jacket as one of the first 73 qualifying entries, with RecallGraph: an app that finds personal files from plain-language questions.',
+    category: 'Winner',
+    file: 'https://github.com/Gaurav-dev-24/RecallGraph',
+    linkText: 'View Project',
+    logo: awsLogo,
   },
 ];
 
@@ -146,7 +170,7 @@ const FlipCard = ({ item, className }) => {
               onClick={(e) => e.stopPropagation()}
               className="px-6 py-2.5 bg-white/10 text-white rounded-lg font-mono text-sm hover:bg-white/20 transition-colors border border-white/20"
             >
-              View Certificate
+              {item.linkText || 'View Certificate'}
             </a>
           ) : (
             <span className="text-gray-500 font-mono text-sm">Certificate Unavailable</span>
@@ -259,6 +283,16 @@ export default function EducationCerts() {
         {/* Certifications & Achievements */}
         <div ref={certRef}>
           <p className="text-gray-500 font-mono text-xs tracking-[0.25em] uppercase mb-8">// Certifications &amp; Achievements</p>
+
+          {/* Awards */}
+          <div className="mb-10">
+            <p className="text-gray-600 text-xs tracking-widest uppercase font-mono mb-4 pl-1">— Awards</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {AWARDS.map((award) => (
+                <FlipCard key={award.id} item={award} />
+              ))}
+            </div>
+          </div>
 
           {/* Certifications */}
           <div className="mb-10">
